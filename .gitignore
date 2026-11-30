@@ -1,0 +1,11 @@
+# Sensitive configuration
+config/
+.env
+
+# Uploaded user files
+uploads/
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
